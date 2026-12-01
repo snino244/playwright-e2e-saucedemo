@@ -1,0 +1,24 @@
+{
+  "name": "playwright-e2e-saucedemo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Suite E2E con Playwright + TypeScript: Page Objects, ambientes por STAGE, sesión reutilizada, Docker y CI con GitHub Actions.",
+  "scripts": {
+    "test": "playwright test",
+    "test:chromium": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:webkit": "playwright test --project=webkit",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:headed": "playwright test --project=chromium --headed",
+    "test:debug": "playwright test --project=chromium --debug",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit",
+    "install:browsers": "playwright install --with-deps"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "@types/node": "^22.0.0",
+    "dotenv": "^18.0.10",
+    "typescript": "^5.9.0"
+  }
+}
